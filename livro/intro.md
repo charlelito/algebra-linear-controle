@@ -1,3 +1,3 @@
-# Álgebra linear para controle e machine learning
+# Linear Algebra and Its Applications
 
-Exercícios resolvidos passo a passo, com código Python executado a cada publicação. Use a barra lateral para navegar por capítulo e subtópico.
+Step-by-step solved exercises, with Python code executed for each post. Use the sidebar to navigate by chapter and subtopic.
