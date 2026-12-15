@@ -1,5 +1,6 @@
 jupyter-book>=1,<2
 numpy
 scipy
+sympy
 matplotlib
 ipykernel
