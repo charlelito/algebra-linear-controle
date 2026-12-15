@@ -1,4 +1,0 @@
-# Vetores e matrizes
-
-```{tableofcontents}
-```

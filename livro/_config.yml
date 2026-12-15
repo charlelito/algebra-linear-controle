@@ -1,5 +1,5 @@
-title: Álgebra linear para controle e ML
-author: Charles Quirino Pimenta
+title: Linear Algebra and Its Applications
+author: Gilbert Strang
 only_build_toc_files: true
 execute:
   execute_notebooks: force
